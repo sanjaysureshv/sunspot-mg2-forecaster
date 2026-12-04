@@ -1,0 +1,74 @@
+# AMOLED Pure Black + Dark Orange + Rounded Liquid Glass theme
+# Fast native system typography (zero external font blocking) and high-contrast OLED colors.
+
+[theme]
+base = "dark"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "18px"
+buttonRadius = "999px"
+font = "sans-serif"
+headingFont = "sans-serif"
+codeFont = "monospace"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "13px"
+headingFontSizes = ["28px", "22px", "18px", "16px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+linkUnderline = false
+paddingTop = "0.75rem"
+paddingBottom = "2.5rem"
+
+primaryColor = "#C2410C"
+backgroundColor = "#000000"
+secondaryBackgroundColor = "#0A0A0C"
+codeBackgroundColor = "#111114"
+textColor = "#F8FAFC"
+linkColor = "#FB923C"
+borderColor = "#26262B"
+codeTextColor = "#E2E8F0"
+
+greenColor = "#34D399"
+redColor = "#F87171"
+yellowColor = "#FBBF24"
+orangeColor = "#EA580C"
+blueColor = "#60A5FA"
+violetColor = "#A78BFA"
+grayColor = "#94A3B8"
+
+chartCategoricalColors = [
+    "#EA580C",
+    "#FBBF24",
+    "#60A5FA",
+    "#34D399",
+    "#A78BFA",
+    "#F87171",
+    "#38BDF8",
+    "#94A3B8",
+]
+chartSequentialColors = [
+    "#180904",
+    "#2F1106",
+    "#4A1B0A",
+    "#7C2D12",
+    "#9A3412",
+    "#C2410C",
+    "#EA580C",
+    "#F97316",
+    "#FB923C",
+    "#FDBA74",
+]
+dataframeBorderColor = "#26262B"
+dataframeHeaderBackgroundColor = "#111114"
+dataframeHeaderTextColor = "#F8FAFC"
+
+[theme.sidebar]
+paddingTop = "0.75rem"
+paddingBottom = "1.5rem"
+backgroundColor = "#050507"
+secondaryBackgroundColor = "#0F1014"
+codeBackgroundColor = "#111114"
+textColor = "#F8FAFC"
+borderColor = "#26262B"
+primaryColor = "#C2410C"
+linkColor = "#FB923C"

@@ -1,0 +1,5 @@
+# Optional offline-only dependencies for downloading full-disk SDO FITS via Fido
+# Keep these separate from requirements.txt so Streamlit Community Cloud stays fast and light.
+sunpy[net]>=5.1,<7.0
+drms>=0.7,<1.0
+zeep>=4.2,<5.0

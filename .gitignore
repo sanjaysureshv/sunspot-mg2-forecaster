@@ -1,0 +1,27 @@
+# Large FITS data and local raw downloads (keep out of Git)
+*.fits
+*.fits.gz
+*.fts
+data/raw/
+data/downloads/
+sunpy/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Jupyter, IDEs, and local agent/backup artifacts
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.agents/
+.claude/
+backups/
+.DS_Store
+Thumbs.db
