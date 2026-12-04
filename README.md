@@ -2,6 +2,8 @@
 
 A lightweight scientific pipeline and Streamlit web application for tracking sunspot umbral/penumbral area evolution from **SDO/HMI continuum intensity** FITS cutouts, quantifying chromospheric excess emission in **Mg II h (~280.3 nm / NB04)** from **Aditya-L1 SUIT** (or **SDO/AIA 1600 Å**), computing temporal rate-of-change features ($dA_u/dt$, $dA_{\text{total}}/dt$, $dE_{\text{MgII}}/dt$), and forecasting near-term active-region evolution against a **persistence baseline**.
 
+> **Access Online or Locally:** You can use the hosted web app directly online at **https://sunspot-mg2-forecaster.streamlit.app/** without installing anything, or host and run it locally on your own computer using the steps below.
+
 > **Scientific Scope:** Continuum and UV/chromospheric intensity metrics track active-region area and emission evolution; they do **not** predict exact flare timing or magnitude. Instrument metadata (`SUIT_MgII_h` vs. `AIA_1600A`) and WCS plate scales are always kept strictly separate.
 
 ---
@@ -119,25 +121,54 @@ This downloads `hmi.Ic_720s` and `aia.lev1_uv_24s` (1600 Å) into `data/raw/` (g
 
 ---
 
-## Quick Start (Local)
+## Hosting Locally (Step-by-Step)
 
+You can run the full application on your own machine (`http://localhost:8501`) or expose it on your local network.
+
+### 1. Prerequisites
+- **Python 3.10+** installed (`python --version`)
+- **Git** installed (`git --version`)
+
+### 2. Clone the Repository
 ```bash
-python -m venv .venv
-# Windows PowerShell:
-.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-
-# Run unit tests
-python -m unittest discover -s tests -v
-
-# Launch the Streamlit app
-streamlit run app.py
+git clone https://github.com/sanjaysureshv/sunspot-mg2-forecaster.git
+cd sunspot-mg2-forecaster
 ```
 
----
+### 3. Create a Virtual Environment & Install Dependencies
 
-## Deploying to GitHub & Streamlit Community Cloud
+**Windows (PowerShell):**
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install --upgrade pip
+pip install -r requirements.txt
+```
 
-1. Push your repository to `https://github.com/sanjaysureshv/sunspot-mg2-forecaster` on branch `main`.
-2. In https://share.streamlit.io, click **Create app** -> select `sanjaysureshv/sunspot-mg2-forecaster`, branch `main`, and main file path `app.py`.
-3. Click **Deploy!** to launch the app with the built-in demo sequence and support for uploaded FITS cutouts or CSVs.
+**macOS / Linux:**
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+*(Optional: If you also want to run `scripts/download_and_crop.py` to fetch SDO FITS files via SunPy `Fido`, install `pip install -r requirements-offline.txt`.)*
+
+### 4. Verify with Unit Tests
+```bash
+python -m unittest discover -s tests -v
+```
+
+### 5. Start the Local Streamlit Server
+```bash
+streamlit run app.py
+```
+Open **http://localhost:8501** in your browser.
+
+**Optional — Custom Port or Local Network (LAN) Access:**
+```bash
+# Run on a custom port (e.g. 8502) or allow other devices on your Wi-Fi/LAN to connect:
+streamlit run app.py --server.port 8501 --server.address 0.0.0.0
+```
+Other devices on the same network can then access `http://<your-local-ip>:8501`.
