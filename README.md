@@ -1,8 +1,14 @@
 # Predictive Modeling of Sunspot Morphodynamics and Mg II h Chromospheric Emission Using SDO/HMI and Aditya-L1 SUIT
 
-A lightweight scientific pipeline and Streamlit web application for tracking sunspot umbral/penumbral area evolution from **SDO/HMI continuum intensity** FITS cutouts, quantifying chromospheric excess emission in **Mg II h (~280.3 nm / NB04)** from **Aditya-L1 SUIT** (or **SDO/AIA 1600 Å**), computing temporal rate-of-change features ($dA_u/dt$, $dA_{\text{total}}/dt$, $dE_{\text{MgII}}/dt$), and forecasting near-term active-region evolution against a **persistence baseline**.
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://sunspot-mg2-forecaster.streamlit.app/)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-orange.svg)](LICENSE)
+
+A lightweight Python heliophysics pipeline and **Streamlit** web application for tracking solar active-region sunspot umbral/penumbral area evolution from **SDO/HMI continuum intensity** FITS cutouts, quantifying chromospheric excess emission in **Mg II h (~280.3 nm / NB04)** from **Aditya-L1 SUIT** (or **SDO/AIA 1600 Å**), computing temporal rate-of-change features ($dA_u/dt$, $dA_{\text{total}}/dt$, $dE_{\text{MgII}}/dt$), and forecasting near-term active-region evolution against a **persistence baseline**.
 
 > **Access Online or Locally:** You can use the hosted web app directly online at **https://sunspot-mg2-forecaster.streamlit.app/** without installing anything, or host and run it locally on your own computer using the steps below.
+
+![Sunspot Morphodynamics & Mg II h Forecaster Dashboard](assets/dashboard-preview.png)
 
 > **Scientific Scope:** Continuum and UV/chromospheric intensity metrics track active-region area and emission evolution; they do **not** predict exact flare timing or magnitude. Instrument metadata (`SUIT_MgII_h` vs. `AIA_1600A`) and WCS plate scales are always kept strictly separate.
 
@@ -13,7 +19,10 @@ A lightweight scientific pipeline and Streamlit web application for tracking sun
 ```text
 ├── .streamlit/
 │   └── config.toml               # AMOLED black theme, dark-orange accents, and rounded layout tokens
+├── assets/
+│   └── dashboard-preview.png     # Web application preview screenshot
 ├── app.py                        # Streamlit web interface (demo, FITS upload, CSV upload, charts, export)
+├── LICENSE                       # MIT License
 ├── requirements.txt              # Slim runtime dependencies for Streamlit Community Cloud
 ├── requirements-offline.txt      # Optional SunPy Fido dependencies for local FITS downloading
 ├── .gitignore                    # Excludes *.fits, raw downloads, local backups, and .venv from Git
@@ -172,3 +181,11 @@ Open **http://localhost:8501** in your browser.
 streamlit run app.py --server.port 8501 --server.address 0.0.0.0
 ```
 Other devices on the same network can then access `http://<your-local-ip>:8501`.
+
+---
+
+## Acknowledgments & License
+
+- **Aditya-L1 SUIT:** Data accessed via the **ISRO PRADAN / ISSDC** archive (Solar Ultraviolet Imaging Telescope developed with IUCAA and partner institutions).
+- **SDO/HMI & SDO/AIA:** Courtesy of NASA/SDO and the HMI/AIA science teams via Stanford **JSOC** and **VSO**.
+- Released under the [MIT License](LICENSE).
