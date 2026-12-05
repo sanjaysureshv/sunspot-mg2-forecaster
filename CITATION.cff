@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "Predictive Modeling of Sunspot Morphodynamics and Mg II h Chromospheric Emission Using SDO/HMI and Aditya-L1 SUIT"
+version: "1.0.0"
+date-released: "2026-12-05"
+doi: "10.5281/zenodo.24866450"
+url: "https://github.com/sanjaysureshv/sunspot-mg2-forecaster"
+repository-code: "https://github.com/sanjaysureshv/sunspot-mg2-forecaster"
+license: MIT
+authors:
+  - name: "sanjaysureshv"
+keywords:
+  - aditya-l1
+  - suit
+  - sdo-hmi
+  - solar-physics
+  - heliophysics
+  - sunspot
+  - space-weather
+  - astropy
+  - streamlit

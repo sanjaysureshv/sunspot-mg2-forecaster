@@ -1,6 +1,7 @@
 # Predictive Modeling of Sunspot Morphodynamics and Mg II h Chromospheric Emission Using SDO/HMI and Aditya-L1 SUIT
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://sunspot-mg2-forecaster.streamlit.app/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24866450.svg)](https://doi.org/10.5281/zenodo.24866450)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-orange.svg)](LICENSE)
 
@@ -22,6 +23,7 @@ A lightweight Python heliophysics pipeline and **Streamlit** web application for
 ├── assets/
 │   └── dashboard-preview.png     # Web application preview screenshot
 ├── app.py                        # Streamlit web interface (demo, FITS upload, CSV upload, charts, export)
+├── CITATION.cff                  # Citation metadata with Zenodo DOI for academic referencing
 ├── LICENSE                       # MIT License
 ├── requirements.txt              # Slim runtime dependencies for Streamlit Community Cloud
 ├── requirements-offline.txt      # Optional SunPy Fido dependencies for local FITS downloading
@@ -181,6 +183,24 @@ Open **http://localhost:8501** in your browser.
 streamlit run app.py --server.port 8501 --server.address 0.0.0.0
 ```
 Other devices on the same network can then access `http://<your-local-ip>:8501`.
+
+---
+
+## Citation
+
+If you use this pipeline or web application in research, reports, or coursework, please cite the archived release (`v1.0.0`):
+
+```bibtex
+@software{sanjaysureshv_2026_sunspot_mg2_forecaster,
+  author       = {sanjaysureshv},
+  title        = {Predictive Modeling of Sunspot Morphodynamics and Mg II h Chromospheric Emission Using SDO/HMI and Aditya-L1 SUIT},
+  year         = 2026,
+  version      = {v1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24866450},
+  url          = {https://doi.org/10.5281/zenodo.24866450}
+}
+```
 
 ---
 
