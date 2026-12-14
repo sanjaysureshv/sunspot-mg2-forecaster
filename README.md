@@ -25,6 +25,7 @@ A lightweight Python heliophysics pipeline and **Streamlit** web application for
 ├── app.py                        # Streamlit web interface (demo, FITS upload, CSV upload, charts, export)
 ├── CITATION.cff                  # Citation metadata with Zenodo DOI for academic referencing
 ├── LICENSE                       # MIT License
+├── THIRD_PARTY_NOTICES.md        # Third-party component (ThreeUI), library, and data policy notices
 ├── requirements.txt              # Slim runtime dependencies for Streamlit Community Cloud
 ├── requirements-offline.txt      # Optional SunPy Fido dependencies for local FITS downloading
 ├── .gitignore                    # Excludes *.fits, raw downloads, local backups, and .venv from Git
@@ -206,6 +207,7 @@ If you use this pipeline or web application in research, reports, or coursework,
 
 ## Acknowledgments & License
 
-- **Aditya-L1 SUIT:** Data accessed via the **ISRO PRADAN / ISSDC** archive (Solar Ultraviolet Imaging Telescope developed with IUCAA and partner institutions).
+- **Aditya-L1 SUIT:** We acknowledge the use of data from the Aditya-L1 mission, retrieved from the Indian Space Science Data Centre (**ISSDC**) **PRADAN** portal (Solar Ultraviolet Imaging Telescope developed with IUCAA and partner institutions).
 - **SDO/HMI & SDO/AIA:** Courtesy of NASA/SDO and the HMI/AIA science teams via Stanford **JSOC** and **VSO**.
-- Released under the [MIT License](LICENSE).
+- **UI Effect:** Bottom `PredictiveArc` visual effect adapted from **ThreeUI** (`@designcodeio/threeui`, MIT License).
+- Released under the [MIT License](LICENSE). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for third-party licenses and mission data notices.
