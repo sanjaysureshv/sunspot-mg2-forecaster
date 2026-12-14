@@ -26,7 +26,7 @@ from src.ui_effects import (
 )
 
 st.set_page_config(
-    page_title="Sunspot morphodynamics & Mg II h forecaster",
+    page_title="Sunspot Morphodynamics & Mg II h Forecaster | SDO/HMI & Aditya-L1 SUIT",
     page_icon=":material/wb_sunny:",
     layout="wide",
 )
