@@ -2,21 +2,44 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata below."
 type: software
 title: "Predictive Modeling of Sunspot Morphodynamics and Mg II h Chromospheric Emission Using SDO/HMI and Aditya-L1 SUIT"
+abstract: "A lightweight Python, Astropy, and Streamlit scientific pipeline and web application for segmenting solar active-region sunspot umbral, penumbral, and chromospheric plage areas from SDO/HMI continuum and ISRO Aditya-L1 SUIT NB04 (Mg II h) or SDO/AIA 1600 A FITS cutouts, with heliocentric foreshortening correction, quality-aware rate-of-change features, and Ridge regression forecasting benchmarked against a persistence baseline."
 version: "1.0.0"
 date-released: "2026-12-05"
 doi: "10.5281/zenodo.24866450"
-url: "https://github.com/sanjaysureshv/sunspot-mg2-forecaster"
+url: "https://sanjaysureshv.github.io/sunspot-mg2-forecaster/"
 repository-code: "https://github.com/sanjaysureshv/sunspot-mg2-forecaster"
 license: MIT
 authors:
   - name: "sanjaysureshv"
 keywords:
   - aditya-l1
+  - isro
+  - pradan
+  - issdc
   - suit
+  - mg-ii-h
+  - nb04
   - sdo-hmi
+  - sdo-aia
+  - aia-1600
   - solar-physics
   - heliophysics
-  - sunspot
   - space-weather
+  - astronomy
+  - astrophysics
+  - sunspot
+  - sunspot-segmentation
+  - solar-active-region
+  - chromosphere
+  - plage
+  - umbra
+  - penumbra
+  - fits
+  - wcs
   - astropy
+  - sunpy
+  - scikit-learn
+  - ridge-regression
+  - time-series-forecasting
   - streamlit
+  - python

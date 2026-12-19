@@ -4,49 +4,126 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Sunspot Morphodynamics &amp; Mg II h Forecaster | SDO/HMI &amp; Aditya-L1 SUIT</title>
-  <meta name="description" content="Open-source Python and Streamlit solar active-region analysis and forecasting tool using SDO/HMI continuum intensity and ISRO Aditya-L1 SUIT Mg II h (NB04) / SDO/AIA 1600 A FITS data." />
-  <meta name="keywords" content="Aditya-L1, SUIT, Mg II h, NB04, SDO/HMI, SDO/AIA 1600, sunspot morphodynamics, solar active region, solar physics, heliophysics, space weather, FITS segmentation, Astropy, Streamlit, Ridge regression" />
+  <meta name="description" content="Open-source Python, Astropy, and Streamlit tool for solar active-region sunspot segmentation (umbra, penumbra, plage) and Mg II h chromospheric emission forecasting using SDO/HMI continuum and ISRO Aditya-L1 SUIT NB04 / SDO/AIA 1600 Å FITS data." />
+  <meta name="keywords" content="Aditya-L1, ISRO, PRADAN, ISSDC, SUIT, NB04, Mg II h, 280.3 nm, SDO/HMI, hmi.Ic_720s, hmi.Ic_45s, SDO/AIA, AIA 1600, aia.lev1_uv_24s, sunspot morphodynamics, sunspot segmentation, umbra, penumbra, chromospheric plage, solar active region, solar physics, heliophysics, space weather, astrophysics, heliocentric foreshortening, FITS cutout, WCS plate scale, Astropy, SunPy Fido, JSOC, VSO, Python, Streamlit, scikit-learn, Ridge regression, time-series forecasting" />
   <meta name="author" content="sanjaysureshv" />
   <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#000000" />
   <link rel="canonical" href="https://sanjaysureshv.github.io/sunspot-mg2-forecaster/" />
   <meta name="google-site-verification" content="YDqgCVMyzqTyASuqe_hmn7zKAN8BsuIw0txE7l1YDpI" />
   <meta name="google-site-verification" content="ssEqkWjOj_Qbg6eWGs0Wh01vwrBd5vbApXfxKRjbR0E" />
 
   <!-- Open Graph / Social Search Tags -->
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sunspot Morphodynamics &amp; Mg II h Forecaster" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:title" content="Sunspot Morphodynamics &amp; Mg II h Forecaster (SDO/HMI &amp; Aditya-L1 SUIT)" />
-  <meta property="og:description" content="Track umbral/penumbral area evolution (I/I_QS, heliocentric mu = cos theta) and Mg II h chromospheric emission with live FITS segmentation and forecasting." />
+  <meta property="og:description" content="Track umbral/penumbral area evolution (I/I_QS, heliocentric mu = cos theta) and Mg II h chromospheric emission with live FITS segmentation and Ridge vs. persistence forecasting." />
   <meta property="og:url" content="https://sanjaysureshv.github.io/sunspot-mg2-forecaster/" />
   <meta property="og:image" content="https://raw.githubusercontent.com/sanjaysureshv/sunspot-mg2-forecaster/main/assets/dashboard-preview.png" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="592" />
+  <meta property="og:image:alt" content="Sunspot Morphodynamics and Mg II h Forecaster Streamlit dashboard preview" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Sunspot Morphodynamics &amp; Mg II h Forecaster | SDO/HMI &amp; Aditya-L1 SUIT" />
   <meta name="twitter:description" content="Interactive Streamlit &amp; Astropy pipeline for SDO/HMI continuum and Aditya-L1 SUIT Mg II h active-region segmentation and forecasting." />
   <meta name="twitter:image" content="https://raw.githubusercontent.com/sanjaysureshv/sunspot-mg2-forecaster/main/assets/dashboard-preview.png" />
+  <meta name="twitter:image:alt" content="Sunspot Morphodynamics and Mg II h Forecaster Streamlit dashboard preview" />
 
   <!-- Structured Data for Google Rich Indexing -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Sunspot Morphodynamics & Mg II h Forecaster",
-    "applicationCategory": "ScientificApplication",
-    "operatingSystem": "Web, Windows, macOS, Linux",
-    "url": "https://sunspot-mg2-forecaster.streamlit.app/",
-    "codeRepository": "https://github.com/sanjaysureshv/sunspot-mg2-forecaster",
-    "sameAs": [
-      "https://doi.org/10.5281/zenodo.24866450",
-      "https://sunspot-mg2-forecaster.streamlit.app/"
-    ],
-    "softwareVersion": "1.0.0",
-    "license": "https://opensource.org/licenses/MIT",
-    "author": {
-      "@type": "Person",
-      "name": "sanjaysureshv"
-    },
-    "keywords": "Aditya-L1, SUIT, Mg II h, SDO/HMI, solar physics, heliophysics, sunspot segmentation, FITS, Streamlit",
-    "description": "Tracking sunspot umbral/penumbral area evolution from SDO/HMI continuum FITS cutouts and chromospheric Mg II h emission from Aditya-L1 SUIT (or SDO/AIA 1600 A)."
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Sunspot Morphodynamics & Mg II h Forecaster",
+        "applicationCategory": "ScientificApplication",
+        "operatingSystem": "Web, Windows, macOS, Linux",
+        "programmingLanguage": "Python",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "url": "https://sunspot-mg2-forecaster.streamlit.app/",
+        "codeRepository": "https://github.com/sanjaysureshv/sunspot-mg2-forecaster",
+        "downloadUrl": "https://github.com/sanjaysureshv/sunspot-mg2-forecaster/releases/tag/v1.0.0",
+        "softwareHelp": "https://github.com/sanjaysureshv/sunspot-mg2-forecaster#readme",
+        "sameAs": [
+          "https://doi.org/10.5281/zenodo.24866450",
+          "https://sunspot-mg2-forecaster.streamlit.app/",
+          "https://github.com/sanjaysureshv/sunspot-mg2-forecaster"
+        ],
+        "softwareVersion": "1.0.0",
+        "license": "https://opensource.org/licenses/MIT",
+        "author": {
+          "@type": "Person",
+          "name": "sanjaysureshv",
+          "url": "https://github.com/sanjaysureshv"
+        },
+        "about": [
+          "Solar physics",
+          "Heliophysics",
+          "Space weather",
+          "Aditya-L1 SUIT",
+          "SDO/HMI",
+          "SDO/AIA 1600 A",
+          "Sunspot segmentation"
+        ],
+        "featureList": [
+          "SDO/HMI continuum umbral and penumbral segmentation (I / I_QS)",
+          "Aditya-L1 SUIT NB04 (Mg II h) and SDO/AIA 1600 A plage and dark-core analysis",
+          "Exact FITS WCS plate-scale area calculation with heliocentric foreshortening correction (mu = cos theta)",
+          "Quality-aware temporal derivatives (dA_u/dt, dA_total/dt, dE_MgII/dt)",
+          "Time-ordered Ridge regression forecasting benchmarked against a persistence baseline",
+          "Built-in demo sequence, paired FITS cutout uploader, processed CSV uploader, and CSV export"
+        ],
+        "citation": "https://doi.org/10.5281/zenodo.24866450",
+        "keywords": "Aditya-L1, ISRO, PRADAN, SUIT, Mg II h, NB04, SDO/HMI, SDO/AIA 1600, solar physics, heliophysics, space weather, sunspot segmentation, FITS, WCS, Astropy, SunPy, Streamlit, Ridge regression",
+        "description": "Tracking sunspot umbral/penumbral area evolution from SDO/HMI continuum FITS cutouts and chromospheric Mg II h emission from Aditya-L1 SUIT (or SDO/AIA 1600 A), with quality-aware rate features and Ridge vs. persistence forecasting."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Where can I download Aditya-L1 SUIT Mg II h FITS data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Register for free on ISRO's ISSDC PRADAN Aditya-L1 portal (https://pradan.issdc.gov.in/al1), choose payload SUIT Level-1 calibrated FITS data, and filter by bandpass NB04 (Mg II h, ~280.3 nm)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I get SDO/HMI continuum and SDO/AIA 1600 A FITS files?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Download hmi.Ic_720s (or hmi.Ic_45s) and aia.lev1_uv_24s (1600 A) for free from Stanford JSOC Exportdata, the Virtual Solar Observatory (VSO), or via the included offline scripts/download_and_crop.py SunPy Fido helper."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I run the Sunspot Morphodynamics & Mg II h Forecaster online without installing Python?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Open https://sunspot-mg2-forecaster.streamlit.app/ in any browser to explore the built-in 16-frame demo sequence, upload paired FITS cutouts or CSV files, and download processed metrics."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does this tool predict exact solar flare timing or magnitude?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Continuum and UV/chromospheric intensity metrics track active-region area and emission evolution against a persistence baseline; they do not predict exact flare timing or magnitude."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 
@@ -97,6 +174,11 @@
       line-height: 1.2;
       margin-bottom: 14px;
     }
+    h2.section-heading {
+      font-size: 1.1rem;
+      margin: 26px 0 12px;
+      color: var(--text);
+    }
     p {
       color: var(--muted);
       margin-bottom: 20px;
@@ -127,6 +209,7 @@
     }
     .preview {
       width: 100%;
+      height: auto;
       border-radius: 16px;
       border: 1px solid var(--border);
       margin-bottom: 24px;
@@ -142,7 +225,7 @@
       border: 1px solid var(--border);
       background: rgba(255, 255, 255, 0.03);
     }
-    .tile h2 {
+    .tile h2, .tile h3 {
       font-size: 15px;
       margin-bottom: 6px;
       color: var(--text);
@@ -150,6 +233,57 @@
     .tile p {
       font-size: 13.5px;
       margin: 0;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      list-style: none;
+    }
+    .tags li {
+      font-size: 12px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.04);
+      color: #e2e8f0;
+    }
+    .faq {
+      display: grid;
+      gap: 10px;
+    }
+    .faq details {
+      padding: 14px 16px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.025);
+    }
+    .faq summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--text);
+    }
+    .faq p {
+      font-size: 13.5px;
+      margin: 8px 0 0;
+    }
+    footer {
+      margin-top: 26px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent-soft);
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
     }
   </style>
 </head>
@@ -168,6 +302,8 @@
       </div>
       <img
         class="preview"
+        width="1024"
+        height="592"
         src="https://raw.githubusercontent.com/sanjaysureshv/sunspot-mg2-forecaster/main/assets/dashboard-preview.png"
         alt="Sunspot Morphodynamics and Mg II h Forecaster Streamlit dashboard preview"
       />
@@ -178,13 +314,67 @@
         </div>
         <div class="tile">
           <h2>SUIT &amp; AIA Separation</h2>
-          <p>Enforces separate metadata and exposure normalization for Aditya-L1 SUIT NB04 and SDO/AIA 1600 A.</p>
+          <p>Enforces separate metadata and exposure normalization for Aditya-L1 SUIT NB04 and SDO/AIA 1600 Å.</p>
         </div>
         <div class="tile">
           <h2>ISRO PRADAN, JSOC &amp; VSO</h2>
           <p>Includes step-by-step instructions and an offline SunPy Fido helper to retrieve real solar FITS data.</p>
         </div>
       </section>
+
+      <h2 class="section-heading">Topics &amp; Search Tags</h2>
+      <ul class="tags" aria-label="Repository topics">
+        <li>aditya-l1</li>
+        <li>isro</li>
+        <li>pradan</li>
+        <li>suit</li>
+        <li>mg-ii-h</li>
+        <li>nb04</li>
+        <li>sdo-hmi</li>
+        <li>sdo-aia</li>
+        <li>solar-physics</li>
+        <li>heliophysics</li>
+        <li>space-weather</li>
+        <li>sunspot-segmentation</li>
+        <li>chromosphere</li>
+        <li>plage</li>
+        <li>fits</li>
+        <li>wcs</li>
+        <li>astropy</li>
+        <li>sunpy</li>
+        <li>scikit-learn</li>
+        <li>ridge-regression</li>
+        <li>time-series-forecasting</li>
+        <li>streamlit</li>
+        <li>python</li>
+      </ul>
+
+      <h2 class="section-heading">Frequently Asked Questions</h2>
+      <section class="faq" aria-label="Frequently asked questions">
+        <details>
+          <summary>Where can I download Aditya-L1 SUIT Mg II h FITS data?</summary>
+          <p>Register for free on ISRO's ISSDC PRADAN Aditya-L1 portal (https://pradan.issdc.gov.in/al1), select payload SUIT Level-1 calibrated FITS data, and filter by bandpass NB04 (Mg II h, ~280.3 nm).</p>
+        </details>
+        <details>
+          <summary>How do I get SDO/HMI continuum and SDO/AIA 1600 Å FITS files?</summary>
+          <p>Download <code>hmi.Ic_720s</code> (or <code>hmi.Ic_45s</code>) and <code>aia.lev1_uv_24s</code> (1600 Å) for free from Stanford JSOC Exportdata, the Virtual Solar Observatory (VSO), or using the offline <code>scripts/download_and_crop.py</code> SunPy Fido script.</p>
+        </details>
+        <details>
+          <summary>Can I run this tool online without installing Python?</summary>
+          <p>Yes. Visit <a href="https://sunspot-mg2-forecaster.streamlit.app/" style="color:var(--accent-soft)">sunspot-mg2-forecaster.streamlit.app</a> to run the built-in 16-frame demo, upload paired FITS cutouts or CSVs, and export metrics.</p>
+        </details>
+        <details>
+          <summary>Does it predict exact solar flare timing or magnitude?</summary>
+          <p>No. Continuum and UV/chromospheric intensity metrics track active-region area and emission evolution against a persistence baseline; they do not predict exact flare timing or magnitude.</p>
+        </details>
+      </section>
+
+      <footer>
+        <a href="https://github.com/sanjaysureshv/sunspot-mg2-forecaster#how-to-download-solar-data-online-free-archives">Data Download Guide</a>
+        <a href="https://github.com/sanjaysureshv/sunspot-mg2-forecaster/blob/main/CITATION.cff">Citation (CFF)</a>
+        <a href="https://github.com/sanjaysureshv/sunspot-mg2-forecaster/blob/main/THIRD_PARTY_NOTICES.md">Third-Party Notices</a>
+        <a href="https://github.com/sanjaysureshv/sunspot-mg2-forecaster/blob/main/LICENSE">MIT License</a>
+      </footer>
     </article>
   </main>
 </body>

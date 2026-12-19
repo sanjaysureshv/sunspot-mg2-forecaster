@@ -1,6 +1,7 @@
 # Predictive Modeling of Sunspot Morphodynamics and Mg II h Chromospheric Emission Using SDO/HMI and Aditya-L1 SUIT
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://sunspot-mg2-forecaster.streamlit.app/)
+[![Project Page](https://img.shields.io/badge/Docs-GitHub%20Pages-ea580c.svg)](https://sanjaysureshv.github.io/sunspot-mg2-forecaster/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24866450.svg)](https://doi.org/10.5281/zenodo.24866450)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-orange.svg)](LICENSE)
@@ -23,6 +24,10 @@ A lightweight Python heliophysics pipeline and **Streamlit** web application for
 ├── assets/
 │   └── dashboard-preview.png     # Web application preview screenshot
 ├── app.py                        # Streamlit web interface (demo, FITS upload, CSV upload, charts, export)
+├── docs/
+│   ├── index.html                # GitHub Pages SEO landing page with meta tags & JSON-LD schema
+│   ├── robots.txt                # Search engine crawler directives
+│   └── sitemap.xml               # XML sitemap for Google Search Console
 ├── CITATION.cff                  # Citation metadata with Zenodo DOI for academic referencing
 ├── LICENSE                       # MIT License
 ├── THIRD_PARTY_NOTICES.md        # Third-party component (ThreeUI), library, and data policy notices
@@ -184,6 +189,12 @@ Open **http://localhost:8501** in your browser.
 streamlit run app.py --server.port 8501 --server.address 0.0.0.0
 ```
 Other devices on the same network can then access `http://<your-local-ip>:8501`.
+
+---
+
+## Topics & Keywords
+
+`aditya-l1` · `isro` · `pradan` · `issdc` · `suit` · `mg-ii-h` · `nb04` · `sdo-hmi` · `hmi.Ic_720s` · `sdo-aia` · `aia-1600` · `solar-physics` · `heliophysics` · `space-weather` · `astrophysics` · `sunspot` · `sunspot-segmentation` · `umbra` · `penumbra` · `chromosphere` · `plage` · `fits` · `wcs` · `astropy` · `sunpy` · `scikit-learn` · `ridge-regression` · `time-series-forecasting` · `streamlit` · `python`
 
 ---
 
