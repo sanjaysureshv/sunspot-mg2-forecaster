@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Live Web App
+    url: https://sunspot-mg2-forecaster.streamlit.app/
+    about: Try the hosted Streamlit app without installing anything locally.
+  - name: GitHub Discussions
+    url: https://github.com/sanjaysureshv/sunspot-mg2-forecaster/discussions
+    about: Ask questions, share solar active-region examples, or discuss ideas.

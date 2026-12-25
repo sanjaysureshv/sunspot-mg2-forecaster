@@ -1,0 +1,50 @@
+name: Bug report
+description: Report a bug, traceback, or FITS header / segmentation issue
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Briefly describe the bug and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Select input source ...
+        3. Adjust slider / upload file ...
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Where did it happen?
+      options:
+        - Live site (sunspot-mg2-forecaster.streamlit.app)
+        - Local Streamlit server
+        - Offline script (scripts/download_and_crop.py)
+    validations:
+      required: true
+  - type: dropdown
+    id: data-source
+    attributes:
+      label: Data source / instrument
+      options:
+        - Built-in Demo Sequence
+        - Aditya-L1 SUIT (NB04 / Mg II h) FITS
+        - SDO/HMI Continuum FITS
+        - SDO/AIA 1600 Å FITS
+        - Processed CSV
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error message / relevant FITS header keys
+      description: Paste any traceback or non-sensitive header keys (CDELT1, CDELT2, CUNIT1, INSTRUME, WAVELNTH, etc.). Do not attach large raw FITS files.
+      render: text

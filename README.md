@@ -19,6 +19,9 @@ A lightweight Python heliophysics pipeline and **Streamlit** web application for
 ## Repository Structure
 
 ```text
+├── .github/
+│   ├── ISSUE_TEMPLATE/           # Structured bug report & feature request forms
+│   └── pull_request_template.md  # Pull request checklist
 ├── .streamlit/
 │   └── config.toml               # AMOLED black theme, dark-orange accents, and rounded layout tokens
 ├── assets/
@@ -29,6 +32,8 @@ A lightweight Python heliophysics pipeline and **Streamlit** web application for
 │   ├── robots.txt                # Search engine crawler directives
 │   └── sitemap.xml               # XML sitemap for Google Search Console
 ├── CITATION.cff                  # Citation metadata with Zenodo DOI for academic referencing
+├── CODE_OF_CONDUCT.md            # Community conduct guidelines
+├── CONTRIBUTING.md               # Guide for reporting issues and submitting pull requests
 ├── LICENSE                       # MIT License
 ├── THIRD_PARTY_NOTICES.md        # Third-party component (ThreeUI), library, and data policy notices
 ├── requirements.txt              # Slim runtime dependencies for Streamlit Community Cloud
@@ -189,6 +194,12 @@ Open **http://localhost:8501** in your browser.
 streamlit run app.py --server.port 8501 --server.address 0.0.0.0
 ```
 Other devices on the same network can then access `http://<your-local-ip>:8501`.
+
+---
+
+## Contributing
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) and our [Code of Conduct](CODE_OF_CONDUCT.md) before opening a pull request. You can also report bugs or suggest features via [GitHub Issues](https://github.com/sanjaysureshv/sunspot-mg2-forecaster/issues) or join conversations in [GitHub Discussions](https://github.com/sanjaysureshv/sunspot-mg2-forecaster/discussions).
 
 ---
 
